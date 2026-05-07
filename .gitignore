@@ -1,0 +1,16 @@
+.vs/
+Builds/
+Binaries/
+x64/
+Debug/
+Release/
+
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.user
+*.suo
+
+.DS_Store
+Thumbs.db
